@@ -1,0 +1,1 @@
+zcc +zx81 bomber.c zxlib.c zxlibASM.c -o bomber.p -create-app
