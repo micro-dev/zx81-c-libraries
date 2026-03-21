@@ -1,0 +1,1 @@
+zcc +zx81 mazogs.c zxlib.c zxlibASM.c -o mazogs.p -create-app
