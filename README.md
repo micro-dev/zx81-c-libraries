@@ -2,5 +2,5 @@ These are C libraries which can be compiled with the Z88DK C multi system compil
 
 * Demoing making Z88DK C fast enough when compiled to ZX81 .p programs.
 * Starting Bomber in C.
-* Add Mazogs splash in C
+* Mazogs splash in C
 
